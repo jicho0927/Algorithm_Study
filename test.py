@@ -1,2 +1,2 @@
 print("Github test!!!!!!")
-printf("For Algorithm!!!!")
+print("For Algorithm!!!!")
